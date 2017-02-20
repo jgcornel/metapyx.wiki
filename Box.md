@@ -1,6 +1,8 @@
 # Box
 
-The `Box` is an abstract class that is central to `metapyx`. It contains all that is common between boxes we might want to draw. A box is anything that can be contained in another box and that can contain other boxes. Furthermore, a box is determined by it's dimensions and it's style elements. The following discusses the methods of the `Box` class.
+The `Box` is an abstract class that is central to `metapyx`. It contains all that is common between boxes we might want to draw. A box is anything that can be contained in another box and that can contain other boxes. Furthermore, a box is determined by its dimensions and its style elements.
+
+Maintaining correct coordinates in a hierarchical boxing system can be complicated. To do this correctly we use the level concept. Top boxes - boxes that are not contained in other boxes - have level `0`, while the level of all other boxes is equal to their parent's level plus one.
 
 ## Details
 
@@ -10,7 +12,7 @@ The `Box` is an abstract class that is central to `metapyx`. It contains all tha
 * `width`
 * `height`
 * `border`
-* `parent: the box this box is contained in, if any.
+* `parent`: the box this box is contained in, if any.
 * `style`: a list of style elements to be used when drawing the box.
 * `children`: the boxes this box contains, if any.
 * `connections`: the connections this box contains, if any.
@@ -50,7 +52,7 @@ Add a style element.
 
 ### `draw(self, canvas, level=0)`
 
-Draw the box on the canvas. 
+Draw the box on the canvas. The `level` argument is used to determine the absolute coordinates of the box. Note that calling `draw` on a box will cause it to call `draw` on all of its children but with the level argument equal to `level+1`.
 
 ### `stretch(self, delta=1)`
 
@@ -60,8 +62,6 @@ Stretching a box will resize it such that all of its children fit. The parameter
 
 Resizes the box. The children and connections are moved accordingly, but they are not resized!
 
+### `get(self, location, level=0)`
 
-
-
-
-
+Returns the coordinates of the box given the level. This is useful to specify the position of objects at a certain level relative to objects that would logically reside at a lower level. This is useful for example if you want to connect the children of two boxes at the same level.
