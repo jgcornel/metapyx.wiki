@@ -1,2 +1,1 @@
-# metapyx
-[metapyx](home)
+# Home
