@@ -39,7 +39,7 @@ class Alignment(Enum):
 
 ## Important note
 
-The effect of calling the layout functions will depend on the order in which they are executed. For example, assume that you have a two dimensional data structure of blocks and that is how you want to show them. In this case, you should do, for example, the following:
+The effect of calling the layout functions will depend on the order in which they are executed. For example, assume you want to show a two dimensional structure of blocks. In this case the correct order is to first align the first elements of each row and then to align the other elements of each row relative to their first element:
 
 ```python
 # assume block_matrix is a list of lists containing blocks
