@@ -1,6 +1,6 @@
 # Box
 
-The `Box` is an abstract class that is central to `metapyx`. It contains all that is common between boxes we might want to draw. A box is anything that can be contained in another box and that can contain other boxes. Furthermore, a box is determined by its dimensions and its style elements.
+`Box` is an abstract class that is central to `metapyx`. It contains all that is common between boxes we might want to draw. A box is anything that can be contained in another box and that can contain other boxes. Furthermore, a box is determined by its dimensions and its style elements.
 
 Maintaining correct coordinates in a hierarchical boxing system can be complicated. To do this correctly we use the level concept. Top boxes - boxes that are not contained in other boxes - have level `0`, while the level of all other boxes is equal to their parent's level plus one.
 
@@ -38,15 +38,15 @@ Maintaining correct coordinates in a hierarchical boxing system can be complicat
 
 `border` determines whether a border should be drawn or not.
 
-### `def add_child(self, child)`
+### `add_child(self, child)`
 
 Add a child. Will update the parent of the added child.
 
-### `def add_connection(self, connection)`
+### `add_connection(self, connection)`
 
 Add a connection.
 
-### `def add_style_element(self, style_element)`
+### `add_style_element(self, style_element)`
 
 Add a style element.
 
