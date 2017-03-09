@@ -86,3 +86,17 @@ Resizes the box. The children and connections are moved accordingly, but they ar
 Returns the coordinates of the box given the level. This is useful to specify the position of objects at a certain level relative to objects that would logically reside at a lower level. This is useful for example if you want to connect the children of two boxes at the same level.
 
 ## Line
+
+A `Line` object represents a single line of text. It is horizontally aligned to the left and vertically to the bottom. This is done because we use south west points of boxes as their origin. A `Line` is not a box but will probably be contained in one. When creating a new line it is possible to specify the text size. The default choice is `text.size.normal`. For example:
+
+```python
+line = Line("A simple line", size=text.size.large)
+```
+
+The text size is a `pyx` construct the library that `metapyx` uses. The following choices exist:
+
+* `text.size.tiny`
+* `text.size.tiny`
+* `text.size.tiny`
+* `text.size.tiny`
+
