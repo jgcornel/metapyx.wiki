@@ -106,4 +106,15 @@ The text size is a `pyx` construct the library that `metapyx` uses. The followin
 * `text.size.huge`
 * `text.size.Huge`
 
+## Connection
+
+A connection consists of straight lines that connect the points specified when creating a new connection. A new `Connection` object may be created as follows:
+
+```python
+p1 = Point(0,0)
+p2 = Point(1,3)
+p3 = Point(3,1)
+c = Connection(p1, p2, p3)
+```
+
 
