@@ -87,7 +87,7 @@ Returns the coordinates of the box given the level. This is useful to specify th
 
 ## Line
 
-A `Line` object represents a single line of text. It is horizontally aligned to the left and vertically to the bottom. This is done because we use south west points of boxes as their origin. A `Line` is not a box but will probably be contained in one. When creating a new line it is possible to specify the text size. The default choice is `text.size.normal`. For example:
+A `Line` object represents a single line of text. It is horizontally aligned to the left and vertically to the bottom. This is done because we use south west points of boxes as their origin. A `Line` is not a box but will probably be contained in one. When creating a new line it is possible to specify the text size. The default choice is `text.size.normalsize`. For example:
 
 ```python
 line = Line("A simple line", size=text.size.large)
@@ -96,7 +96,14 @@ line = Line("A simple line", size=text.size.large)
 The text size is a `pyx` construct the library that `metapyx` uses. The following choices exist:
 
 * `text.size.tiny`
-* `text.size.tiny`
-* `text.size.tiny`
-* `text.size.tiny`
+* `text.size.scriptsize`
+* `text.size.footnotesize`
+* `text.size.small`
+* `text.size.normalsize`
+* `text.size.large`
+* `text.size.Large`
+* `text.size.LARGE`
+* `text.size.huge`
+* `text.size.Huge`
+
 
